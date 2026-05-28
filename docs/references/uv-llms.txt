@@ -1,0 +1,3 @@
+uv reference placeholder.
+
+This is an Astro/Node project and does not require Python uv by default. Keep this file for future Python tooling if needed.

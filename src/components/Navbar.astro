@@ -1,0 +1,53 @@
+<nav class="nav">
+  <a class="brand" href="/">Kang JunHyuk</a>
+  <div class="links">
+    <a href="/research">Research</a>
+    <a href="/projects">Projects</a>
+    <a href="/publications">Publications</a>
+    <a href="/contact">Contact</a>
+  </div>
+</nav>
+
+<style>
+  .nav {
+    width: min(100% - 32px, var(--max-width));
+    margin: 0 auto;
+    padding: 24px 0;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+  }
+
+  .brand {
+    font-weight: 700;
+    text-decoration: none;
+  }
+
+  .links {
+    display: flex;
+    gap: 20px;
+  }
+
+  .links a {
+    color: var(--color-muted);
+    text-decoration: none;
+    font-size: 14px;
+  }
+
+  .links a:hover {
+    color: var(--color-text);
+  }
+
+  @media (max-width: 640px) {
+    .nav {
+      align-items: flex-start;
+      gap: 12px;
+      flex-direction: column;
+    }
+
+    .links {
+      flex-wrap: wrap;
+      gap: 12px;
+    }
+  }
+</style>

@@ -1,0 +1,29 @@
+---
+import BaseLayout from '@layouts/BaseLayout.astro';
+import Navbar from '@components/Navbar.astro';
+import Footer from '@components/Footer.astro';
+---
+
+<BaseLayout title="Publications | Kang JunHyuk">
+  <Navbar />
+  <main class="page">
+    <h1>Publications</h1>
+    <p>This page is a placeholder. Replace it with real portfolio content.</p>
+  </main>
+  <Footer />
+</BaseLayout>
+
+<style>
+  .page {
+    padding: 72px 0;
+  }
+
+  h1 {
+    font-size: 48px;
+    margin: 0 0 16px;
+  }
+
+  p {
+    color: var(--color-muted);
+  }
+</style>

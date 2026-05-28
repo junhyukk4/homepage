@@ -1,0 +1,3 @@
+Design-system reference notes for LLM-assisted development.
+
+Use this file to store preferred design patterns, typography rules, UI examples, and constraints for future agent prompts.

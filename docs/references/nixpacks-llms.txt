@@ -1,0 +1,3 @@
+Nixpacks reference placeholder.
+
+This project does not require Nixpacks by default. Keep this file only as a reference if deployment moves to a platform requiring build image inference.
